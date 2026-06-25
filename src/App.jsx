@@ -12,6 +12,7 @@ function App() {
  
   const featuredDetails = [
     {
+      id: 1,
       image: "/nancy-chair.png",
       name: "Nancy Chair",
       price: "Only $90",
@@ -19,6 +20,7 @@ function App() {
         "When an unknown printer took a galley of type and scrambled it to make a type specimen book. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia.",
     },
     {
+      id: 2,
       image: "/table-wood-pine.png",
       name: "Table Wood Pine",
       price: "Only $50",
@@ -26,6 +28,7 @@ function App() {
         "Excepteur sint occaecat cupidatat non proident, sunt in culpaqui officia deserunt mollit anim id est laborum.",
     },
     {
+      id: 3,
       image: "/art-deco-home.png",
       name: "Art Deco Home",
       price: "Only $30",

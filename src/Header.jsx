@@ -12,6 +12,7 @@ export default function Header() {
    const wishlistItems = useSelector(
     (state) => state.wishlist.items
   );
+  console.log(wishlistItems);
   const cartItems = useSelector(
   (state) => state.cart.items
 );

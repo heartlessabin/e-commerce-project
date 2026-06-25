@@ -20,7 +20,7 @@ const cartSubtotal = cartItems.reduce(
   (total, item) =>
     total +
     Number(item.price.replace("$", "")) * item.quantity,
-  0
+  0   
 );
 
 console.log("Cart Items:", cartItems);

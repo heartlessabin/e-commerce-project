@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { useDispatch } from "react-redux";
+import { addToWishlist } from "./redux/wishlistSlice";
 import {
   addToCart,
   increaseQuantity,
@@ -160,7 +161,8 @@ function SellingCard({ isOpen = false, onClick, product }) {
                     >
                       Add to cart
                     </button>
-                    <button className="border border-[#dddddd] text-[20px] w-[46px] h-[46px] leading-[46px] inline-flex justify-center items-center transition-all hover:text-primary">
+                    <button className="border border-[#dddddd] text-[20px] w-[46px] h-[46px] leading-[46px] inline-flex justify-center items-center transition-all hover:text-primary"
+                    onClick={() => dispatch(addToWishlist(product))}>
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         width="1em"

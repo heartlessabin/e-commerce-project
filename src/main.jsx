@@ -22,6 +22,7 @@ import store from "./redux/store";
 import Cart from "./Cart"
 import SellingCard from "./SellingCard"
 import Checkout from "./Checkout"
+import ProductGallery from "./featured-listing/ProductGallery"
 
 let router = createBrowserRouter([
   {
@@ -67,7 +68,11 @@ let router = createBrowserRouter([
   {
     path: "/checkout",
     Component: Checkout
-  }
+  },
+  {
+  path: "/gallery/:id",
+  Component: ProductGallery
+}
   
 ]);
 createRoot(document.getElementById("root")).render(

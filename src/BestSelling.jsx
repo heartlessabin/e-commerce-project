@@ -14,28 +14,28 @@ function BestSelling() {
   const dispatch = useDispatch();
   const bestSellingDetails = [
     {
-      id: 1,
+      id: 101,
       image: "/Animi-Dolor-Pariatur.jpg",
       name: "Animi Dolor Pariatur",
       price: "$10.00",
       inStock: true,
     },
     {
-      id: 2,
+      id: 102,
       image: "/Art-Deco-Home.jpg",
       name: "Art Deco Home",
       price: "$30.00",
       inStock: true,
     },
     {
-      id: 3,
+      id: 103,
       image: "/Artificial-Potted-Plant.jpg",
       name: "Artificial Potted Plant",
       price: "$40.00",
        inStock: false,
     },
     {
-      id: 4,
+      id: 104,
       image: "/Dark-Green-Jug.jpg",
       name: "Dark Green Jug",
       price: "$19.00 - $17.10",
@@ -44,7 +44,7 @@ function BestSelling() {
       discount: "-10%",
     },
     {
-      id: 5,
+      id: 105,
       image: "/Drinking-Glasses.jpg",
       name: "Drinking Glasses",
       price: "$21.00",
@@ -52,7 +52,7 @@ function BestSelling() {
     },
   ];
 
-  const [isSellingCardOpen, setIsSellingCardOpen] = useState(false);
+  const [isSellingCardOpen, setIsSellingCardOpen] = useState(false); 
   const [selectedProduct, setSelectedProduct] = useState(null);
 
   return (
